@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the accompanying paper (details to be completed)."
+title: "Reliability of particle-shape rankings in nanofluid boundary-layer models: code and computed results"
+type: software
+authors:
+  - family-names: "[Family name]"
+    given-names: "[Given name]"
+    affiliation: "[Affiliation]"
+version: "1.0.0-rc1"
+# date-released and repository-code: to be added when the repository is created
+keywords:
+  - nanofluids
+  - boundary layers
+  - heat transfer
+  - similarity solutions
+  - effective-medium theory
+  - boundary-value problems
+  - reproducible research
+# license: to be added once chosen (see README)
